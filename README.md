@@ -20,8 +20,6 @@ The Sales Report program asks you to read 12 monthly sales and generate a sales 
 - Six-Month Moving Average Report.
 - Sales Report (Highest to Lowest): Display the sales from highest to lowest.
 
-A detailed description of the Sales Report lab: [sales-report-lab.pdf](https://canvas.ku.edu/courses/185426/files/16704168/download?download_frd=1)
-
 ## Programming problem #2. Matrix Manipulation [30 points]
 
 The Matrix Manipulation program asks you to read input for two matrices and develop functions for the following matrix manipulations:
@@ -29,8 +27,6 @@ The Matrix Manipulation program asks you to read input for two matrices and deve
 - Multiply Two Matrices: This function should take two matrices as input and return their product.
 - Transpose a Matrix: This function should take a matrix as input and return its transpose.
 - Print a Matrix: This function should take a matrix as input and print it in a user-friendly format.
-
-A detailed description of the Matrix Manipulation lab: [matrix-lab.pdf](https://canvas.ku.edu/courses/185426/files/16704169/download?download_frd=1)
 
 ---
 
